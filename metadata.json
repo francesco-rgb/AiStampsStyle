@@ -1,0 +1,8 @@
+{
+  "name": "AI Stamp Style Transfer nano banana improved",
+  "description": "An application that uses AI to transfer the artistic style of rare postage stamps to an image captured from your webcam.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "prompt": ""
+}
